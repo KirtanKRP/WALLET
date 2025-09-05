@@ -13,7 +13,7 @@ Welcome to the Multi-Signature (Multisig) Wallet challenge! This project demonst
 - 🔒 **Multi-Signature Security**: Transactions require approval from a predefined number of wallet owners, preventing unauthorized access.
 - 📝 **Transaction Management**: Owners can submit, confirm, revoke, and execute transactions with full transparency.
 - 👥 **Owner Roles**: Assign multiple owners with unique permissions to collaboratively manage the wallet.
-- 📊 **Activity Logs**: Emit detailed events for every wallet operation, ensuring auditability and traceability.
+- 📊 **Activity Logs**: Emit detailed events for  every wallet operation, ensuring auditability and traceability.
 
 🌟 **Project Goals**
 
@@ -357,3 +357,4 @@ For more in-depth details and the latest updates, visit the [smart-cache-cli pac
 Explore more challenges or contribute to this project!
 
 > 🏃 Head to your next challenge [here](https://speedrunstylus.com/challenge/uniswap-v2-stylus).
+
